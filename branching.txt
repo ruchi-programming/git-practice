@@ -1,0 +1,1 @@
+Git can support separate lines of development.
